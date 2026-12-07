@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Image Lab — TECH WEEK</title>
+<link rel="stylesheet" href="/admin/lab.css">
+</head>
+<body>
+<section id="lab" hidden aria-label="Visual Intelligence Lab">
+ <canvas id="labbg" aria-hidden="true"></canvas>
+ <header class="lhead"><button class="lb" id="lExit" type="button">&larr; SITE</button><div class="brand">IEEE-IUA <span>VISUAL INTELLIGENCE LAB</span></div><button class="lb" id="lLite" type="button" aria-pressed="false">LIGHT MODE</button></header>
+ <div id="sIntro" class="screen"><div class="reactor"><i></i><i></i><i></i></div><h2>VISUAL INTELLIGENCE LAB</h2><p>FORENSIC IMAGE RECONSTRUCTION SYSTEM</p><button class="go" id="lInit" type="button">INITIALIZE PORTAL</button></div>
+ <div id="sGallery" class="screen" hidden>
+  <div class="gwrap">
+   <div id="stage" tabindex="0" aria-label="Image portals. Use arrow keys or swipe."></div>
+   <div class="gnav"><button class="lb" id="gPrev" type="button" aria-label="Previous portal">&lsaquo;</button><label class="go small" for="fAdd">+ UPLOAD IMAGES</label><button class="lb" id="gNext" type="button" aria-label="Next portal">&rsaquo;</button></div>
+   <div id="meta"></div>
+  </div>
+  <aside class="rail" aria-label="QR codes"></aside>
+ </div>
+ <div id="sWork" class="screen" hidden>
+  <nav class="tabs" role="tablist">
+   <button class="lb" id="wBack" type="button">&larr; GALLERY</button>
+   <button role="tab" data-tab="inspect">INSPECT</button><button role="tab" data-tab="analysis">ANALYSIS</button><button role="tab" data-tab="elements">ELEMENTS</button><button role="tab" data-tab="rebuild">REBUILD</button><button role="tab" data-tab="compare">COMPARE</button><button role="tab" data-tab="versions">VERSIONS</button>
+  </nav>
+  <div class="work">
+   <div class="view">
+    <div class="vtools"><button data-z="fit">FIT</button><button data-z="1">100%</button><button data-z="2">200%</button><button data-z="4">400%</button><button data-z="8">800%</button><button data-z="out" aria-label="Zoom out">&minus;</button><button data-z="in" aria-label="Zoom in">+</button><button data-z="focus">FOCUS AREA</button><output id="zOut"></output></div>
+    <div class="vport"><canvas id="view" tabindex="0" aria-label="Image viewer. Drag to pan, wheel or pinch to zoom."></canvas><canvas id="asm" aria-hidden="true"></canvas><div id="busy" hidden>PROCESSING</div></div>
+    <div id="probe">Move or tap on the image to read a pixel.</div>
+   </div>
+   <div class="side2"><div id="panel2"></div><aside class="rail" aria-label="QR codes"></aside></div>
+  </div>
+ </div>
+ <input type="file" id="fAdd" accept="image/*" multiple class="vh"><input type="file" id="fRep" accept="image/*" class="vh">
+ <div id="lmsg" role="status"></div>
+</section>
+
+<div id="focus"></div>
+<script src="/admin/lab.js"></script>
+</body>
+</html>
