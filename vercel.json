@@ -1,5 +1,5 @@
 {
-  "outputDirectory": "public",
+  "outputDirectory": "puplic",
   "rewrites": [{ "source": "/media/:file", "destination": "/api/media/:file" }, { "source": "/admin", "destination": "/admin/index.html" }],
   "headers": [
     { "source": "/admin/(.*)", "headers": [
