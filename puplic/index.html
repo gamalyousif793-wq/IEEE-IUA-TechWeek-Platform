@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030711">
+<title>IEEE-IUA — The Digital Dimension</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="veil"></div>
+<main id="cards" aria-label="Three QR codes"></main>
+<header id="hero"><h1 aria-label="IEEE IUA"><svg viewBox="-9 -9.2 488.6 110" aria-hidden="true"><path fill-rule="nonzero" d="M 95.94 14.2 L 113.43 14.2 L 113.43 77.35 L 95.94 77.35 Z M 95.94 14.2"/><path fill-rule="nonzero" d="M 122.61 77.35 L 122.61 14.2 L 170.71 14.2 L 170.71 26.45 L 140.1 26.45 L 140.1 39.47 L 168.26 39.47 L 168.26 51.72 L 140.1 51.72 L 140.1 65.1 L 170.71 65.1 L 170.71 77.35 Z M 122.61 77.35"/><path fill-rule="nonzero" d="M 180.52 77.35 L 180.52 14.2 L 228.61 14.2 L 228.61 26.45 L 198 26.45 L 198 39.47 L 226.15 39.47 L 226.15 51.72 L 198 51.72 L 198 65.1 L 228.61 65.1 L 228.61 77.35 Z M 180.52 77.35"/><path fill-rule="nonzero" d="M 238.4 77.35 L 238.4 14.2 L 286.5 14.2 L 286.5 26.45 L 255.9 26.45 L 255.9 39.47 L 284.05 39.47 L 284.05 51.72 L 255.9 51.72 L 255.9 65.1 L 286.5 65.1 L 286.5 77.35 Z M 238.4 77.35"/><path fill-rule="nonzero" d="M 40.5 52.11 C 40.27 56.57 40.21 60.7 39.88 65.17 C 41.64 65.33 43.64 65.48 45.52 65.21 L 44.96 52.75 L 44.86 52.15 C 43.43 52.21 42.07 52.27 40.5 52.11 M 29.48 39.59 C 27.3 40.68 24.11 42.33 24.46 45.31 C 24.93 46.93 26.69 47.99 28.08 48.66 C 35.79 52.05 46.02 52.17 54.16 49.63 C 56.17 48.86 58.87 47.73 59.24 45.27 C 59.21 43.24 57.06 41.96 55.52 41.18 L 55.52 41.09 C 56.05 40.87 56.68 40.68 57.23 40.62 L 57.23 40.57 C 54.51 40.08 51.88 39.37 49.23 38.67 C 49.75 39.82 50.11 41.05 50.54 42.25 C 51.33 42 52.14 41.8 53 41.69 C 54.39 42.23 56.39 43.01 56.58 44.75 C 56.74 46.38 54.96 47.17 53.83 47.83 C 47.86 50 41.14 50.21 34.92 48.56 C 33.2 48.02 30.71 47.32 30.5 45.13 C 31.72 42.25 34.88 41.65 37.52 40.95 C 36.16 40.08 34.79 39.3 33.47 38.34 C 32.05 38.41 30.75 39.04 29.48 39.59 M 42.66 22.2 L 41.89 24.68 L 38.02 35.78 C 38.99 35.88 40.19 35.78 41.14 35.88 L 41.14 35.97 L 40.58 48.52 L 40.68 48.66 C 41.91 48.78 43.46 48.84 44.73 48.62 L 44.73 48.43 L 44.22 36.25 L 44.3 35.84 L 47.71 35.78 C 46 31.29 44.36 26.75 42.77 22.2 Z M 40.87 16.62 C 43.72 14.68 46.27 17.39 48.48 18.95 C 57.03 25.82 65.09 33.69 71.23 42.57 C 72 43.72 72.35 45.5 71.66 46.8 C 70.06 49.46 67.92 51.88 65.88 54.34 L 65.88 54.48 C 60.8 59.88 55.44 65.44 49.64 70.02 C 46.82 71.74 44.22 75.5 40.58 73.17 C 32.28 67.11 24.34 59.57 17.61 51.49 C 16.47 49.71 14.69 48.25 13.9 46.24 C 12.79 43.51 15.23 41.55 16.63 39.5 C 23.49 31.04 32.01 22.73 40.87 16.62 M 48.02 8.54 L 44.86 4.06 C 44.47 3.83 43.99 3.44 43.56 3.32 C 42.63 2.92 41.62 3.41 40.87 3.98 L 35.15 11.43 C 25.99 22.77 15.14 33.38 3.3 41.5 C 2.37 42.23 0.97 42.95 0.68 44.15 C 0.38 45.23 0.94 46.13 1.61 46.8 C 11.09 53.33 20.15 61.08 28.22 69.92 C 29.65 71.42 30.81 72.92 32.21 74.33 C 34.57 77.47 37.34 80.63 39.51 84 C 40.19 84.71 40.31 85.88 41.37 86.23 C 42.2 86.52 43.23 86.71 44.02 86.23 L 44.82 85.44 C 54.62 71.54 67.06 59.07 80.96 48.99 C 82.35 47.75 85 47.29 85.04 44.98 C 84.95 43.92 84.32 42.87 83.41 42.29 L 83.18 42.25 C 76.03 37.39 69.37 31.89 63.09 25.64 L 56.16 18.4 C 53.34 15.28 50.61 11.83 48.02 8.54 M 39.84 14.91 C 42.63 12.74 46.14 14.54 48.48 16.54 C 50.94 18.42 53.5 20.55 55.75 22.72 L 56.16 22.96 C 62.38 28.73 68.15 35.14 72.9 41.92 C 73.67 43.1 74.35 44.44 73.92 46.01 C 72.34 49.96 69.12 53.12 66.31 56.57 C 60.22 63.12 53.81 69.45 46.62 74.51 C 45.17 75.54 43.21 76.48 41.47 75.67 C 36.18 72.9 31.72 68.37 27.1 64.23 C 21.73 59.26 16.34 53.46 12.27 47.4 C 11.67 46.55 11.5 45.5 11.52 44.38 C 12.04 42.29 13.47 40.57 14.83 38.8 C 19.64 32.68 25.52 26.87 31.47 21.56 C 31.61 21.42 31.86 21.13 32.07 21 C 34.63 18.79 37.16 16.83 39.84 14.91"/><path fill-rule="evenodd" d="M 57.07 80.26 L 56.47 80.26 L 56.47 79.5 L 56.95 79.5 C 57.2 79.5 57.55 79.52 57.55 79.85 C 57.55 80.2 57.37 80.26 57.07 80.26 M 58.27 79.92 C 58.27 79.2 57.79 78.97 56.97 78.97 L 55.79 78.97 L 55.79 82.12 L 56.47 82.12 L 56.47 80.8 L 56.79 80.8 L 57.52 82.12 L 58.32 82.12 L 57.51 80.74 C 57.93 80.7 58.27 80.5 58.27 79.92 M 56.96 82.8 L 56.96 82.8 C 55.79 82.8 54.86 81.9 54.86 80.54 C 54.86 79.2 55.79 78.3 56.96 78.3 C 58.09 78.3 59.06 79.2 59.06 80.54 C 59.06 81.9 58.09 82.8 56.96 82.8 M 56.96 77.61 C 55.4 77.61 54.01 78.7 54.01 80.54 C 54.01 82.4 55.4 83.48 56.96 83.48 C 58.5 83.48 59.89 82.4 59.89 80.54 C 59.89 78.7 58.5 77.61 56.96 77.61"/><path fill-rule="nonzero" d="M301 14.2H304.4V77.35H301Z"/><path fill-rule="nonzero" d="M319 14.2H336.5V77.35H319Z"/><path fill-rule="nonzero" d="M347 14.2H364.5V52C364.5 61 367.5 65.4 374 65.4C380.5 65.4 383.5 61 383.5 52V14.2H401V52C401 69.5 391 78.4 374 78.4C357 78.4 347 69.5 347 52Z"/><path fill-rule="evenodd" d="M406 77.35L428.5 14.2H447.5L470 77.35H451.5L447.6 65H428.4L424.5 77.35ZM432 53H444L438 33Z"/></svg></h1><p class="d">THE DIGITAL DIMENSION</p><p class="x">SCAN TO EXPLORE</p></header>
+<div class="ui chrome side" id="left">IEEE</div>
+<div class="ui chrome side" id="right">THE DIGITAL DIMENSION</div>
+<footer class="ui chrome" id="bottom"><div id="status"><span id="phase">INITIATING</span><div id="bar"><span></span></div><span id="count"></span></div></footer>
+<nav id="panel" aria-label="Experience controls">
+ <button id="bPause" title="Pause / Resume (Space)" aria-label="Pause or resume" aria-pressed="false"></button>
+ <button id="bSound" title="Sound on / off (M)" aria-label="Sound on or off" aria-pressed="false"></button>
+ <button id="bFull" title="Fullscreen (F)" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+ <button id="bQR" title="Return to QR codes (R)" aria-label="Return to QR codes"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM18 14h2M14 20v-1"/></svg></button>
+ <button id="bStatic" title="Static QR mode (Q)" aria-label="Static QR mode" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M9 9v6M15 9v6"/></svg></button>
+</nav>
+<div id="alert" role="alert"></div>
+<button class="teaser" id="tReplay" type="button" aria-label="Replay the opening"><span class="ring"></span><span class="play"></span><b>REPLAY<br>OPENING</b></button>
+<button class="teaser" id="tPoster" type="button" aria-label="View the IEEE IUA Tech Week poster"><span class="ring"></span><img alt="IEEE IUA Tech Week poster"><span class="cap">TECH WEEK</span></button>
+<div id="open" aria-label="Opening: IEEE IUA Tech Week" hidden>
+ <canvas id="obg" aria-hidden="true"></canvas>
+ <div id="ocard"><span class="halo"></span><img alt="IEEE IUA Tech Week poster"><span class="sheen"><i></i></span><span class="scan"></span><span class="edge"></span><span class="c c1"></span><span class="c c2"></span><span class="c c3"></span><span class="c c4"></span></div>
+ <canvas id="ofg" aria-hidden="true"></canvas>
+ <p id="oskip">TAP TO SKIP</p>
+</div>
+<div id="pview" role="dialog" aria-modal="true" aria-label="Tech Week poster" hidden><img alt="IEEE IUA Tech Week poster, full view"><button class="btn" type="button">CLOSE</button></div>
+
+<div id="focus" role="dialog" aria-modal="true" aria-label="QR code detail"><h2></h2><canvas></canvas><div class="url"></div><div class="row"><a class="btn" target="_blank" rel="noopener noreferrer">OPEN LINK</a><button class="btn" type="button">CLOSE</button></div></div>
+<noscript><p style="position:fixed;inset:40% 20px;text-align:center;z-index:9">JavaScript is required to generate the QR codes.</p></noscript>
+
+<script src="part1.js"></script>
+<script src="part2.js"></script>
+<script src="part3.js"></script>
+<script src="part4.js"></script>
+<script src="part5.js"></script>
+</body>
+</html>
